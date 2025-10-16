@@ -1,0 +1,27 @@
+{
+  "user": {
+    "name": "Sharron Powell",
+    "email": "sharron.powell@example.com",
+    "gender": "female",
+    "location": "Sallins, Ireland",
+    "picture": "https://randomuser.me/api/portraits/women/40.jpg"
+  },
+  "phone_number": "+33 6 30 51 92 87",
+  "iban": "FR936005958069624G6WZ19T999",
+  "credit_card": {
+    "card_number": "4087608747964771",
+    "card_type": "Visa",
+    "expiration_date": "12/2028",
+    "cvv": "219"
+  },
+  "random_name": "Laniah",
+  "pet": "Sinister",
+  "quote": {
+    "content": "No great mind has ever existed without a touch of madness.",
+    "author": "Aristotle"
+  },
+  "joke": {
+    "content": "My parents raised me as an only child, which really annoyed my younger brother.",
+    "type": "Misc"
+  }
+}
